@@ -1769,7 +1769,7 @@ export const POSTS: Record<string, Post> = {
       { type: "p", text: "Notice what's absent: Social Security numbers and EINs do not belong on invoices. Your client gets those once, securely, via your W-9 — never on a document that gets forwarded around an accounts-payable department." },
       { type: "h2", text: "A worked example" },
       { type: "p", text: "Maya does freelance UX work for a startup at $85/hour. In May she logs 32 hours. Her invoice INV-2026-014, dated June 1: 'UX design — May 2026, 32 hrs @ $85' = $2,720, Net 15, ACH details at the bottom. No tax lines. The startup pays $2,720 in full; Maya sets aside roughly 25–30% of it for federal income tax and self-employment tax, because nobody withheld anything for her. In January, the startup files a 1099-NEC reporting everything they paid her, and her own invoice records match it to the dollar." },
-      { type: "callout", text: "Create a clean contractor invoice in about two minutes with the <a href=\"/freelance-invoice-template-usa\">free US freelance invoice template</a> — rate, hours, Net terms and your logo, downloaded as a PDF." },
+      { type: "callout", text: "Create a clean contractor invoice in about two minutes with the <a href=\"/freelancer-invoice\">free freelance invoice generator</a> — rate, hours, Net terms and your logo, downloaded as a PDF." },
       { type: "h2", text: "Tax habits that save you in April" },
       { type: "ol", items: [
         "Set aside 25–30% of every invoice as you're paid, in a separate account.",

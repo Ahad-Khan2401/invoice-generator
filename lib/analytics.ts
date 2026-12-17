@@ -44,13 +44,27 @@ declare global {
 /* Keys that must never leave the browser even if passed by mistake. */
 const BLOCKED = /name|email|phone|address|amount|total|rate|price|client|notes|bank|desc|logo|token|hash/i;
 
+/*
+ * GA4 reads event params called source / medium / campaign (and term, content)
+ * as traffic-source fields: sending { source: "header_cta" } starts a new
+ * session attributed to "header_cta" and wipes the real source (google,
+ * chatgpt.com...). Rename them so in-app click locations stay event data only.
+ */
+const RENAMED: Record<string, string> = {
+  source: "entry_point",
+  medium: "entry_medium",
+  campaign: "entry_campaign",
+  term: "entry_term",
+  content: "entry_content",
+};
+
 export function track(event: AnalyticsEvent, params: Record<string, Primitive | undefined> = {}): void {
   if (typeof window === "undefined" || typeof window.gtag !== "function") return;
   const clean: Record<string, Primitive> = {};
   for (const [k, v] of Object.entries(params)) {
     if (v === undefined || BLOCKED.test(k)) continue;
     if (typeof v === "string" && v.length > 60) continue;
-    clean[k] = v;
+    clean[RENAMED[k] ?? k] = v;
   }
   try { window.gtag("event", event, clean); } catch { /* ignore */ }
 }

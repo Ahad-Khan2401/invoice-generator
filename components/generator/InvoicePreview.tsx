@@ -109,6 +109,7 @@ const InvoicePreview = forwardRef<HTMLDivElement, Props>(function InvoicePreview
       {show.email && (from.email || !from.name) && <p style={{ fontSize: 11.5, color: tpl.hSecondary, marginTop: 3, overflowWrap: "anywhere" }}>{from.email || "you@example.com"}</p>}
       {show.phone && from.phone && <p style={{ fontSize: 11, color: tpl.hTertiary, marginTop: 2 }}>{from.phone}</p>}
       {show.address && from.address && <p style={{ fontSize: 11, color: tpl.hTertiary, marginTop: 2, whiteSpace: "pre-line", overflowWrap: "anywhere" }}>{from.address}</p>}
+      {from.taxId && <p style={{ fontSize: 11, fontWeight: 700, color: tpl.hSecondary, marginTop: 3, overflowWrap: "anywhere" }}>{from.taxId}</p>}
     </div>
   );
 
@@ -209,6 +210,7 @@ const InvoicePreview = forwardRef<HTMLDivElement, Props>(function InvoicePreview
           {show.email && (to.email || !to.name) && <p style={{ fontSize: 11.5, color: "#475569", marginTop: 3, overflowWrap: "anywhere" }}>{to.email || "client@example.com"}</p>}
           {show.phone && to.phone && <p style={{ fontSize: 11, color: "#64748b", marginTop: 2 }}>{to.phone}</p>}
           {show.address && to.address && <p style={{ fontSize: 11, color: "#64748b", marginTop: 2, whiteSpace: "pre-line", overflowWrap: "anywhere" }}>{to.address}</p>}
+          {to.taxId && <p style={{ fontSize: 11, fontWeight: 700, color: "#475569", marginTop: 3, overflowWrap: "anywhere" }}>{to.taxId}</p>}
         </div>
 
         {/* ── Items table ── */}

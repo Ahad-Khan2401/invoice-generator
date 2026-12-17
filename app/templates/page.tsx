@@ -33,8 +33,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
     blurb: "Open with the right currency and tax wording — GST, VAT, HST, or sales tax.",
     slugs: [
       "invoice-generator-usa", "invoice-generator-canada", "invoice-generator-uk",
-      "invoice-generator-australia", "invoice-generator-australia-gst", "invoice-generator-india",
-      "invoice-generator-pakistan", "freelance-invoice-template-usa", "invoice-template-canada",
+      "invoice-generator-australia", "invoice-generator-india", "invoice-generator-pakistan",
     ],
   },
   {
