@@ -158,42 +158,7 @@ export const LANDING: Record<string, Landing> = {
     profession: "shops, service providers, and small businesses",
     keywords: ["free bill generator", "bill generator", "bill generator pdf", "create a bill online", "online bill generator"],
   },
-  "online-bill-maker": {
-    h1: "Free Online Bill Maker",
-    sub: "Make a bill online and download a professional PDF in seconds — free, no account, no watermark.",
-    title: "Free Online Bill Maker — Make a Bill & Download PDF",
-    desc: "Make a bill online for free with our bill maker. Enter your details and items, apply tax, and download a professional PDF bill instantly. No signup.",
-    profession: "shops, freelancers, and small businesses",
-    keywords: ["online bill maker", "bill maker", "make a bill online", "free bill maker", "bill maker app"],
-  },
-  "bill-format": {
-    h1: "Free Bill Format — Create a Bill in PDF",
-    sub: "Use a clean, professional bill format and download your bill as a PDF in seconds — completely free.",
-    title: "Bill Format — Free PDF Bill Format Generator Online",
-    desc: "Create a bill using a professional bill format online for free. Fill in your items and tax, then download a print-ready PDF bill. No signup, no software needed.",
-    profession: "shops, service providers, and small businesses",
-    keywords: ["bill format", "bill format pdf", "bill format in word", "simple bill format", "cash bill format"],
-  },
-
   /* ───────── High-volume keyword pages ───────── */
-  "free-invoice-generator": {
-    h1: "Free Invoice Generator — Create & Download PDF Invoices",
-    sub: "The fastest free invoice generator online. Fill in your details, add items, and download a professional PDF invoice instantly — no signup, no watermark.",
-    title: "Free Invoice Generator — Create PDF Invoices Online Instantly",
-    desc: "Create professional PDF invoices in seconds with our free invoice generator. Add your logo, apply tax, and download instantly — no account required.",
-    profession: "freelancers, consultants, and small businesses",
-    keywords: ["free invoice generator", "invoice generator free", "free invoice maker", "create invoice free", "free invoice creator", "invoice generator online free"],
-  },
-
-  "invoice-template-free": {
-    h1: "Free Invoice Template — Download & Fill Online",
-    sub: "Use a professional free invoice template — fill it out in your browser and download a clean PDF in seconds. No software, no signup.",
-    title: "Free Invoice Template — Fill Out & Download PDF Online",
-    desc: "Get a free invoice template you can fill out and download as a PDF instantly. Customise your logo, tax rate, and payment terms. No signup needed.",
-    profession: "freelancers, contractors, and small businesses",
-    keywords: ["free invoice template", "invoice template free", "free invoice template pdf", "invoice template download free", "simple invoice template free"],
-  },
-
   "construction-invoice": {
     h1: "Free Construction Invoice Generator",
     sub: "Create professional construction invoices for labour, materials, and projects. Download a clean PDF in seconds — free, no signup.",
@@ -203,55 +168,7 @@ export const LANDING: Record<string, Landing> = {
     keywords: ["construction invoice", "construction invoice template", "builder invoice", "contractor invoice template", "construction billing", "labour invoice"],
   },
 
-  "invoice-generator-australia-gst": {
-    h1: "Free GST Invoice Generator — Australia",
-    sub: "Create compliant GST invoices for Australia. Add your ABN, apply 10% GST, and download a professional PDF invoice instantly.",
-    title: "Free GST Invoice Generator Australia — Create ABN PDF Invoices",
-    desc: "Generate GST-compliant invoices for Australia free. Add your ABN, apply 10% GST, and download a clean PDF — for sole traders and small businesses.",
-    profession: "Australian freelancers, sole traders, and small businesses",
-    currencySymbol: "A$",
-    keywords: ["gst invoice generator australia", "australian gst invoice", "abn invoice generator", "tax invoice australia", "gst tax invoice"],
-  },
-
   /* ───────── High-CPC USA/Canada/UK/AUS pages ───────── */
-  "invoice-generator-for-small-business": {
-    h1: "Free Invoice Generator for Small Business",
-    sub: "Create professional invoices for your small business in seconds. Download a clean PDF instantly — no software, no subscription, no signup.",
-    title: "Free Invoice Generator for Small Business — PDF Invoices Online",
-    desc: "Free invoice generator for small businesses. Create professional invoices, add your logo, apply tax, and download a PDF instantly. No signup, no cost.",
-    profession: "small business owners",
-    keywords: ["invoice generator for small business", "small business invoice generator", "small business invoice template", "invoice maker small business", "free invoicing for small business"],
-  },
-
-  "free-invoice-maker": {
-    h1: "Free Invoice Maker — Create Professional Invoices Online",
-    sub: "The fastest free invoice maker online. Fill in your details and download a professional PDF in under 60 seconds. No signup, no watermark on download.",
-    title: "Free Invoice Maker — Create & Download Professional PDF Invoices",
-    desc: "Create professional invoices free with our online invoice maker. Add your business details, items, and tax, then download a PDF instantly. No signup.",
-    profession: "freelancers, contractors, and small businesses",
-    keywords: ["free invoice maker", "invoice maker free", "invoice maker online", "invoice creator free", "make an invoice free"],
-  },
-
-  "freelance-invoice-template-usa": {
-    h1: "Free Freelance Invoice Template — USA",
-    sub: "Create a professional freelance invoice for US clients. Add your rate, apply applicable taxes, and download a clean PDF instantly.",
-    title: "Free Freelance Invoice Template USA — Create PDF Invoices Online",
-    desc: "Free freelance invoice template for US freelancers. Set your hourly or project rate, add Net 30 terms, and download a professional PDF invoice.",
-    profession: "US freelancers and independent contractors",
-    currencySymbol: "$",
-    keywords: ["freelance invoice template usa", "freelancer invoice template usa", "us freelance invoice", "invoice template for freelancers usa", "1099 invoice template"],
-  },
-
-  "invoice-template-canada": {
-    h1: "Free Invoice Template — Canada (GST/HST Ready)",
-    sub: "Create Canadian invoices with proper GST/HST fields. Download a professional PDF invoice in seconds — free, no signup.",
-    title: "Free Invoice Template Canada — GST/HST Invoice Generator Online",
-    desc: "Free Canadian invoice template with GST/HST support. Apply the right tax rate for your province and download a clean PDF invoice. No signup needed.",
-    profession: "Canadian freelancers and small businesses",
-    currencySymbol: "CA$",
-    keywords: ["invoice template canada", "canada invoice template", "canada gst invoice template", "hst invoice template", "canadian invoice generator"],
-  },
-
   /* ───────── By profession (batch 2 — long-tail, low competition) ───────── */
   "photographer-invoice": {
     h1: "Free Invoice Generator for Photographers",

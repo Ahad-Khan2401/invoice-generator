@@ -62,7 +62,7 @@ export async function readJson<T = unknown>(req: Request, maxBytes: number = LIM
 }
 
 /* ─── Party / item / document shapes shared with the client ────────── */
-export interface PartyIn { name: string; email: string; phone: string; address: string }
+export interface PartyIn { name: string; email: string; phone: string; address: string; taxId: string }
 export interface ItemIn  { id: number; desc: string; qty: number; rate: number }
 
 export const DOC_TYPES = ["invoice", "receipt", "quotation", "estimate"] as const;
@@ -79,6 +79,7 @@ export function party(v: unknown): PartyIn {
     email:   str(o.email),
     phone:   str(o.phone, 60),
     address: str(o.address, 600),
+    taxId:   str(o.taxId, 60),
   };
 }
 

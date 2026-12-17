@@ -13,7 +13,8 @@ export type DiscType  = "%" | "fixed";
 export type TemplateKey = "classic" | "minimal" | "bold";
 export type PaperSize = "a4" | "letter";
 
-export interface Party { name: string; email: string; phone: string; address: string }
+/** taxId: free text such as "GSTIN 27AAAAA0000A1Z5", "VAT GB123456789" or "ABN 51 824 753 556". Optional so older saved docs stay valid. */
+export interface Party { name: string; email: string; phone: string; address: string; taxId?: string }
 export interface Item  { id: number; desc: string; qty: number; rate: number }
 export interface Currency { s: string; l: string }
 
@@ -66,7 +67,7 @@ export const DOC_TYPE_INFO: Record<DocType, { label: string; upper: string; desc
 };
 
 export const today = () => localIso(new Date());
-export const blankParty = (): Party => ({ name: "", email: "", phone: "", address: "" });
+export const blankParty = (): Party => ({ name: "", email: "", phone: "", address: "", taxId: "" });
 
 export function defaultNotes(docType: DocType): string {
   switch (docType) {
@@ -117,7 +118,7 @@ const n = (v: unknown, d = 0) => (typeof v === "number" && isFinite(v) ? v : typ
 const img = (v: unknown) => (typeof v === "string" && /^data:image\/(png|jpe?g|gif|webp|svg\+xml);base64,/i.test(v) && v.length < 2_000_000 ? v : null);
 const party = (v: unknown): Party => {
   const o = (v && typeof v === "object" ? v : {}) as Record<string, unknown>;
-  return { name: s(o.name, 200), email: s(o.email, 200), phone: s(o.phone, 60), address: s(o.address, 600) };
+  return { name: s(o.name, 200), email: s(o.email, 200), phone: s(o.phone, 60), address: s(o.address, 600), taxId: s(o.taxId, 60) };
 };
 
 export function sanitizeDoc(input: unknown, base: InvoiceDoc = newDoc()): InvoiceDoc {

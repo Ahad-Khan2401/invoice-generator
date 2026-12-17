@@ -809,11 +809,12 @@ export default function InvoiceGenerator({
                       <Inp type="email" label="Your email" srOnly value={doc.from.email} placeholder="Email" accent={color} autoComplete="email" onChange={(v) => setFrom({ email: v })} />
                       <Inp type="tel" label="Your phone" srOnly value={doc.from.phone} placeholder="Phone" accent={color} autoComplete="tel" onChange={(v) => setFrom({ phone: v })} />
                       <TxtArea label="Your address" srOnly value={doc.from.address} placeholder="Address" accent={color} onChange={(v) => setFrom({ address: v })} />
+                      <Inp label="Your tax ID" srOnly value={doc.from.taxId ?? ""} placeholder="Tax ID, e.g. VAT GB123456789, GSTIN or ABN (optional)" accent={color} onChange={(v) => setFrom({ taxId: v })} />
                       {profileSaved && !exampleActive && (
                         <p className="ig-saved">
                           <span style={{ color: "#15803d", fontWeight: 800 }}>✓</span>
                           {isLoggedIn ? "Saved to your account — your next document starts pre-filled." : "Saved on this device — your next document starts pre-filled."}
-                          <button type="button" onClick={() => { patch({ from: { name: "", email: "", phone: "", address: "" }, brandLogo: null }); }} className="ig-linkbtn">Clear</button>
+                          <button type="button" onClick={() => { patch({ from: blankParty(), brandLogo: null }); }} className="ig-linkbtn">Clear</button>
                         </p>
                       )}
                     </div>
@@ -824,7 +825,7 @@ export default function InvoiceGenerator({
                       <div style={{ marginBottom: 10 }}>
                         <ClientPicker clients={clients} current={doc.to} accent={color} limit={clientsLimit} saving={savingClient}
                           locked={false} onUpgrade={() => openModal("upgrade", "clients_limit")}
-                          onPick={(c) => setTo({ name: c.name, email: c.email, phone: c.phone, address: c.address })} onSave={saveClient} />
+                          onPick={(c) => setTo({ name: c.name, email: c.email, phone: c.phone, address: c.address, taxId: "" })} onSave={saveClient} />
                       </div>
                     )}
                     <div className="ig-stack">
@@ -832,6 +833,7 @@ export default function InvoiceGenerator({
                       <Inp type="email" label="Client email" srOnly value={doc.to.email} placeholder="Client email" accent={color} onChange={(v) => setTo({ email: v })} />
                       <Inp type="tel" label="Client phone" srOnly value={doc.to.phone} placeholder="Client phone" accent={color} onChange={(v) => setTo({ phone: v })} />
                       <TxtArea label="Client address" srOnly value={doc.to.address} placeholder="Client address" accent={color} onChange={(v) => setTo({ address: v })} />
+                      <Inp label="Client tax ID" srOnly value={doc.to.taxId ?? ""} placeholder="Client tax ID, if registered (optional)" accent={color} onChange={(v) => setTo({ taxId: v })} />
                     </div>
                   </div>
                 </div>
